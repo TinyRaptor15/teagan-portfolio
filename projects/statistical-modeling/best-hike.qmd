@@ -1,0 +1,39 @@
+---
+title: "What Makes the Best Hike? A Statistical Approach"
+description: "An ANCOVA model of 3,197 AllTrails national park trails: which route types, features, and parks earn the highest ratings."
+---
+
+[← Statistical Modeling](index.qmd)
+
+<span class="project-tag">R · ANCOVA · emmeans · AllTrails data</span>
+
+## Research question
+
+Which trail characteristics are associated with higher AllTrails ratings in U.S. national parks, and once those are accounted for, which parks offer the best hiking?
+
+## Data and methods
+
+- **Data:** 3,197 rated trails from AllTrails, including park, difficulty, route type (loop, out and back, point to point), length, elevation gain, and whether the trail has a waterfall, wildlife, or views. Length and elevation were converted to miles and feet.
+- **Model:** a linear (ANCOVA) model of `average_rating` with park, difficulty, route type, waterfall, wildlife, views, length, elevation gain, and a route type × views interaction.
+- **Inference:** Type II ANOVA tests, estimated marginal means and Tukey-adjusted pairwise contrasts with `emmeans`, and 95% confidence intervals.
+- **Diagnostics:** added-variable plots, residual histogram and skewness, and a fitted-vs-residual plot to check the L.I.N.E. assumptions.
+
+## Key findings
+
+- **Point to point trails rate highest:** adjusted mean 4.49, compared with 4.29 for loops and 4.21 for out and back trails. All pairwise differences are significant after Tukey adjustment.
+- **Waterfalls give the most consistent boost:** about +0.10 rating points (95% CI 0.05 to 0.14, p < 0.0001).
+- **Views matter most on out and back trails:** +0.17 points (p < 0.0001). The effect is not significant for loop or point to point trails.
+- **Wildlife helps a little:** +0.04 points (95% CI 0.001 to 0.078, p = 0.045).
+- **Top park:** among parks with at least 30 trails, Canyonlands National Park has the highest adjusted rating (4.58, 95% CI 4.46 to 4.71), followed by Capitol Reef and Sequoia & Kings Canyon.
+
+## Limitations
+
+The model explains a modest share of the variation (adjusted R² ≈ 0.15). Residuals are left-skewed and show unequal variance, and reviews from the same hikers may not be independent. Coefficient estimates and confidence intervals hold up reasonably well with this sample size, but prediction intervals should be treated with caution.
+
+## Full report
+
+<a class="btn btn-primary" href="best-hike-statistical-approach.pdf" target="_blank">Open the full report (PDF)</a>
+
+<object data="best-hike-statistical-approach.pdf" type="application/pdf" width="100%" height="900px" style="border: 1px solid var(--light-sage); border-radius: 12px; margin-top: 1.5rem;">
+  <p>Your browser can't display the PDF here. <a href="best-hike-statistical-approach.pdf">Download it instead.</a></p>
+</object>

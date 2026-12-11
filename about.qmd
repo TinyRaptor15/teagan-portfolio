@@ -1,0 +1,20 @@
+---
+title: "About Me"
+---
+
+I'm **Teagan J. Smith**, a data scientist interested in making complex information understandable and useful.
+
+> **Edit this introduction:** Add your education, background, research interests, and what motivates your work. This is placeholder copy, not a statement of verified credentials.
+
+## Technical interests
+
+- Exploratory data analysis and visualization
+- Statistical modeling and inference
+- Machine learning and predictive analytics
+- Reproducible research with R and Python
+
+*Edit this list to reflect your actual experience and skills.*
+
+## Connect
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/teagan-smith-j1522/)

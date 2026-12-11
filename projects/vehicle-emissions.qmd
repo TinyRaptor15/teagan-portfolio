@@ -1,0 +1,33 @@
+---
+title: "Vehicle Emissions Analysis"
+---
+
+<span class="project-tag">R · Python · Environmental Data</span>
+
+> **Draft project page:** Replace all placeholders with your verified methods and results before sharing publicly.
+
+## Research question
+
+How do measured vehicle emissions vary across sampling years, locations, and vehicle characteristics? Refine this question to match your study.
+
+## Data and methods
+
+Describe the dataset, sampling process, data cleaning, models, and statistical comparisons here.
+
+## Visualizations
+
+Add a figure to `assets/` and reference it with Markdown, for example:
+
+```markdown
+![Emissions across sampling years](../assets/emissions-by-year.png)
+```
+
+You can also add executable R or Python code blocks to a `.qmd` file.
+
+## Key findings
+
+Add evidence-based results and limitations here. No findings are asserted in this starter template.
+
+## Code and reproducibility
+
+Link to a public GitHub repository or describe how readers can reproduce the analysis.

@@ -1,0 +1,13 @@
+---
+title: "Exploratory Data Analysis"
+---
+
+[← All project categories](../index.qmd)
+
+Projects in this category will explore data cleaning, descriptive statistics, and visualization.
+
+::: {.empty-state}
+**Projects coming soon**
+
+When you finish a project, add its `.qmd` file to this folder and link to it here.
+:::

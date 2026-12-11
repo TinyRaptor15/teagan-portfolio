@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "projects/**/*.pdf"
+    - "assets/*.pdf"
+
+website:
+  title: "Teagan J. Smith"
+  site-url: "https://YOUR-USERNAME.github.io/teagan-portfolio/"
+  navbar:
+    background: "#234B3B"
+    foreground: "#FFFFFF"
+    left:
+      - text: Home
+        href: index.qmd
+      - text: About
+        href: about.qmd
+      - text: Projects
+        href: projects/index.qmd
+      - text: Résumé
+        href: resume.qmd
+    right:
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/teagan-smith-j1522/
+  page-footer:
+    center: "© 2026 Teagan J. Smith"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true

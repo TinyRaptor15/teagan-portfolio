@@ -1,0 +1,49 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero}
+::: {.hero-copy}
+<span class="eyebrow">DATA SCIENCE PORTFOLIO</span>
+
+# Hi, I'm Teagan J. Smith.
+
+## Data Scientist
+
+I explore complex questions through data analysis, statistical methods, and thoughtful visualization. This introduction is editable—replace it with your own story when you're ready.
+
+[Explore my projects](projects/index.qmd){.btn .btn-primary} [About me](about.qmd){.btn .btn-outline-secondary}
+:::
+::: {.hero-photo}
+![Profile photo placeholder. Replace assets/profile-placeholder.svg with your own headshot.](assets/profile-placeholder.svg){width="210"}
+:::
+:::
+
+## Explore my work
+
+Browse projects by topic. These categories are ready for future projects; no completed work is claimed yet.
+
+::: {.category-grid}
+::: {.category-card}
+### Exploratory Data Analysis
+
+Data cleaning, exploration, and visualization.
+
+[Explore category →](projects/exploratory-data-analysis/index.qmd)
+:::
+::: {.category-card}
+### Statistical Modeling
+
+Regression, inference, and statistical methods.
+
+[Explore category →](projects/statistical-modeling/index.qmd)
+:::
+::: {.category-card}
+### Machine Learning
+
+Predictive modeling and model evaluation.
+
+[Explore category →](projects/machine-learning/index.qmd)
+:::
+:::

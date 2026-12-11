@@ -1,0 +1,29 @@
+---
+title: "Projects"
+---
+
+Browse my data science work by category. Individual projects will be added as they are completed.
+
+::: {.category-grid}
+::: {.category-card}
+### Exploratory Data Analysis
+
+Exploration, cleaning, and visualization of data.
+
+[View category →](exploratory-data-analysis/index.qmd)
+:::
+::: {.category-card}
+### Statistical Modeling
+
+Statistical inference, regression, and modeling.
+
+[View category →](statistical-modeling/index.qmd)
+:::
+::: {.category-card}
+### Machine Learning
+
+Predictive modeling and evaluation.
+
+[View category →](machine-learning/index.qmd)
+:::
+:::

@@ -1,0 +1,11 @@
+---
+title: "Résumé"
+---
+
+My résumé will be available here soon.
+
+In the meantime, you can [connect with me on LinkedIn](https://www.linkedin.com/in/teagan-smith-j1522/).
+
+<!-- When ready, put your PDF at assets/resume.pdf and replace the paragraph above with:
+[Download my résumé (PDF)](assets/resume.pdf)
+-->

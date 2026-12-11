@@ -1,0 +1,13 @@
+---
+title: "Machine Learning"
+---
+
+[← All project categories](../index.qmd)
+
+Projects in this category will explore machine learning, predictive modeling, and evaluation.
+
+::: {.empty-state}
+**Projects coming soon**
+
+When you finish a project, add its `.qmd` file to this folder and link to it here.
+:::

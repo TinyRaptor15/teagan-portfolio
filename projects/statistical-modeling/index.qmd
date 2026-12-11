@@ -1,0 +1,17 @@
+---
+title: "Statistical Modeling"
+---
+
+[← All project categories](../index.qmd)
+
+Projects in this category will focus on statistical inference, regression, and model interpretation.
+
+::: {.category-grid}
+::: {.category-card}
+### What Makes the Best Hike?
+
+An ANCOVA model of 3,197 national park trails from AllTrails, looking at which route types, features, and parks earn the highest ratings.
+
+[View project →](best-hike.qmd)
+:::
+:::
