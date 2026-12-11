@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "My résumé will be available here soon.\nIn the meantime, you can connect with me on LinkedIn."
+  },
+  {
+    "objectID": "projects/statistical-modeling/index.html",
+    "href": "projects/statistical-modeling/index.html",
+    "title": "Statistical Modeling",
+    "section": "",
+    "text": "← All project categories\nProjects in this category will focus on statistical inference, regression, and model interpretation.\n\n\nWhat Makes the Best Hike?\nAn ANCOVA model of 3,197 national park trails from AllTrails, looking at which route types, features, and parks earn the highest ratings.\nView project →"
+  },
+  {
+    "objectID": "projects/machine-learning/index.html",
+    "href": "projects/machine-learning/index.html",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "← All project categories\nProjects in this category will explore machine learning, predictive modeling, and evaluation.\n\nProjects coming soon\nWhen you finish a project, add its .qmd file to this folder and link to it here."
+  },
+  {
+    "objectID": "projects/exploratory-data-analysis/index.html",
+    "href": "projects/exploratory-data-analysis/index.html",
+    "title": "Exploratory Data Analysis",
+    "section": "",
+    "text": "← All project categories\nProjects in this category will explore data cleaning, descriptive statistics, and visualization.\n\nProjects coming soon\nWhen you finish a project, add its .qmd file to this folder and link to it here."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I’m Teagan J. Smith, a data scientist interested in making complex information understandable and useful."
+  },
+  {
+    "objectID": "about.html#technical-interests",
+    "href": "about.html#technical-interests",
+    "title": "About Me",
+    "section": "Technical interests",
+    "text": "Technical interests\n\nExploratory data analysis and visualization\nStatistical modeling and inference\nMachine learning and predictive analytics\nReproducible research with R and Python\n\nEdit this list to reflect your actual experience and skills."
+  },
+  {
+    "objectID": "about.html#connect",
+    "href": "about.html#connect",
+    "title": "About Me",
+    "section": "Connect",
+    "text": "Connect\nConnect with me on LinkedIn"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Teagan J. Smith.",
+    "section": "",
+    "text": "DATA SCIENCE PORTFOLIO\n\n\n\n\nI explore complex questions through data analysis, statistical methods, and thoughtful visualization. This introduction is editable—replace it with your own story when you’re ready.\nExplore my projects About me\n\n\n\n\n\n\n\nProfile photo placeholder. Replace assets/profile-placeholder.svg with your own headshot."
+  },
+  {
+    "objectID": "index.html#data-scientist",
+    "href": "index.html#data-scientist",
+    "title": "Hi, I’m Teagan J. Smith.",
+    "section": "",
+    "text": "I explore complex questions through data analysis, statistical methods, and thoughtful visualization. This introduction is editable—replace it with your own story when you’re ready.\nExplore my projects About me"
+  },
+  {
+    "objectID": "index.html#explore-my-work",
+    "href": "index.html#explore-my-work",
+    "title": "Hi, I’m Teagan J. Smith.",
+    "section": "Explore my work",
+    "text": "Explore my work\nBrowse projects by topic. These categories are ready for future projects; no completed work is claimed yet.\n\n\nExploratory Data Analysis\nData cleaning, exploration, and visualization.\nExplore category →\n\n\nStatistical Modeling\nRegression, inference, and statistical methods.\nExplore category →\n\n\nMachine Learning\nPredictive modeling and model evaluation.\nExplore category →"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Browse my data science work by category. Individual projects will be added as they are completed.\n\n\nExploratory Data Analysis\nExploration, cleaning, and visualization of data.\nView category →\n\n\nStatistical Modeling\nStatistical inference, regression, and modeling.\nView category →\n\n\nMachine Learning\nPredictive modeling and evaluation.\nView category →"
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html",
+    "href": "projects/statistical-modeling/best-hike.html",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "",
+    "text": "← Statistical Modeling\nR · ANCOVA · emmeans · AllTrails data"
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html#research-question",
+    "href": "projects/statistical-modeling/best-hike.html#research-question",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "Research question",
+    "text": "Research question\nWhich trail characteristics are associated with higher AllTrails ratings in U.S. national parks, and once those are accounted for, which parks offer the best hiking?"
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html#data-and-methods",
+    "href": "projects/statistical-modeling/best-hike.html#data-and-methods",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nData: 3,197 rated trails from AllTrails, including park, difficulty, route type (loop, out and back, point to point), length, elevation gain, and whether the trail has a waterfall, wildlife, or views. Length and elevation were converted to miles and feet.\nModel: a linear (ANCOVA) model of average_rating with park, difficulty, route type, waterfall, wildlife, views, length, elevation gain, and a route type × views interaction.\nInference: Type II ANOVA tests, estimated marginal means and Tukey-adjusted pairwise contrasts with emmeans, and 95% confidence intervals.\nDiagnostics: added-variable plots, residual histogram and skewness, and a fitted-vs-residual plot to check the L.I.N.E. assumptions."
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html#key-findings",
+    "href": "projects/statistical-modeling/best-hike.html#key-findings",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "Key findings",
+    "text": "Key findings\n\nPoint to point trails rate highest: adjusted mean 4.49, compared with 4.29 for loops and 4.21 for out and back trails. All pairwise differences are significant after Tukey adjustment.\nWaterfalls give the most consistent boost: about +0.10 rating points (95% CI 0.05 to 0.14, p &lt; 0.0001).\nViews matter most on out and back trails: +0.17 points (p &lt; 0.0001). The effect is not significant for loop or point to point trails.\nWildlife helps a little: +0.04 points (95% CI 0.001 to 0.078, p = 0.045).\nTop park: among parks with at least 30 trails, Canyonlands National Park has the highest adjusted rating (4.58, 95% CI 4.46 to 4.71), followed by Capitol Reef and Sequoia & Kings Canyon."
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html#limitations",
+    "href": "projects/statistical-modeling/best-hike.html#limitations",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "Limitations",
+    "text": "Limitations\nThe model explains a modest share of the variation (adjusted R² ≈ 0.15). Residuals are left-skewed and show unequal variance, and reviews from the same hikers may not be independent. Coefficient estimates and confidence intervals hold up reasonably well with this sample size, but prediction intervals should be treated with caution."
+  },
+  {
+    "objectID": "projects/statistical-modeling/best-hike.html#full-report",
+    "href": "projects/statistical-modeling/best-hike.html#full-report",
+    "title": "What Makes the Best Hike? A Statistical Approach",
+    "section": "Full report",
+    "text": "Full report\nOpen the full report (PDF)\n\n\nYour browser can’t display the PDF here. Download it instead."
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html",
+    "href": "projects/vehicle-emissions.html",
+    "title": "Vehicle Emissions Analysis",
+    "section": "",
+    "text": "R · Python · Environmental Data"
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html#research-question",
+    "href": "projects/vehicle-emissions.html#research-question",
+    "title": "Vehicle Emissions Analysis",
+    "section": "Research question",
+    "text": "Research question\nHow do measured vehicle emissions vary across sampling years, locations, and vehicle characteristics? Refine this question to match your study."
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html#data-and-methods",
+    "href": "projects/vehicle-emissions.html#data-and-methods",
+    "title": "Vehicle Emissions Analysis",
+    "section": "Data and methods",
+    "text": "Data and methods\nDescribe the dataset, sampling process, data cleaning, models, and statistical comparisons here."
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html#visualizations",
+    "href": "projects/vehicle-emissions.html#visualizations",
+    "title": "Vehicle Emissions Analysis",
+    "section": "Visualizations",
+    "text": "Visualizations\nAdd a figure to assets/ and reference it with Markdown, for example:\n![Emissions across sampling years](../assets/emissions-by-year.png)\nYou can also add executable R or Python code blocks to a .qmd file."
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html#key-findings",
+    "href": "projects/vehicle-emissions.html#key-findings",
+    "title": "Vehicle Emissions Analysis",
+    "section": "Key findings",
+    "text": "Key findings\nAdd evidence-based results and limitations here. No findings are asserted in this starter template."
+  },
+  {
+    "objectID": "projects/vehicle-emissions.html#code-and-reproducibility",
+    "href": "projects/vehicle-emissions.html#code-and-reproducibility",
+    "title": "Vehicle Emissions Analysis",
+    "section": "Code and reproducibility",
+    "text": "Code and reproducibility\nLink to a public GitHub repository or describe how readers can reproduce the analysis."
+  }
+]
